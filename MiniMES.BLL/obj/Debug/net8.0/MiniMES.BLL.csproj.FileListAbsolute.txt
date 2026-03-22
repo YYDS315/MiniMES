@@ -1,0 +1,17 @@
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.BLL.deps.json
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.BLL.dll
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.BLL.pdb
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.DAL.dll
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.Model.dll
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.DAL.pdb
+D:\MesProject\MiniMES.BLL\bin\Debug\net8.0\MiniMES.Model.pdb
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.csproj.AssemblyReference.cache
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.AssemblyInfoInputs.cache
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.AssemblyInfo.cs
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.csproj.CoreCompileInputs.cache
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES..1D34AB43.Up2Date
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.dll
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\refint\MiniMES.BLL.dll
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\MiniMES.BLL.pdb
+D:\MesProject\MiniMES.BLL\obj\Debug\net8.0\ref\MiniMES.BLL.dll

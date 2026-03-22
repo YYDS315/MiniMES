@@ -1,0 +1,15 @@
+D:\MesProject\MiniMES.DAL\bin\Debug\net8.0\MiniMES.DAL.deps.json
+D:\MesProject\MiniMES.DAL\bin\Debug\net8.0\MiniMES.DAL.dll
+D:\MesProject\MiniMES.DAL\bin\Debug\net8.0\MiniMES.DAL.pdb
+D:\MesProject\MiniMES.DAL\bin\Debug\net8.0\MiniMES.Model.dll
+D:\MesProject\MiniMES.DAL\bin\Debug\net8.0\MiniMES.Model.pdb
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.csproj.AssemblyReference.cache
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.AssemblyInfoInputs.cache
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.AssemblyInfo.cs
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.csproj.CoreCompileInputs.cache
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES..6977D4C0.Up2Date
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.dll
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\refint\MiniMES.DAL.dll
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\MiniMES.DAL.pdb
+D:\MesProject\MiniMES.DAL\obj\Debug\net8.0\ref\MiniMES.DAL.dll

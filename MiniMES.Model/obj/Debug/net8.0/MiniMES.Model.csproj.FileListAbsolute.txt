@@ -1,0 +1,11 @@
+D:\MesProject\MiniMES.Model\bin\Debug\net8.0\MiniMES.Model.deps.json
+D:\MesProject\MiniMES.Model\bin\Debug\net8.0\MiniMES.Model.dll
+D:\MesProject\MiniMES.Model\bin\Debug\net8.0\MiniMES.Model.pdb
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.AssemblyInfoInputs.cache
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.AssemblyInfo.cs
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.csproj.CoreCompileInputs.cache
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.dll
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\refint\MiniMES.Model.dll
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\MiniMES.Model.pdb
+D:\MesProject\MiniMES.Model\obj\Debug\net8.0\ref\MiniMES.Model.dll

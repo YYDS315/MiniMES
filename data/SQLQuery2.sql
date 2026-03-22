@@ -1,0 +1,1 @@
+select * from [dbo].[tb_report_record];
